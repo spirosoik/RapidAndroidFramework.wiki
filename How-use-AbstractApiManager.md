@@ -48,8 +48,8 @@ public interface FoursquareApiService {
 ```java
     public FoursquareApiManager()
     {
-        RestAdapter.Builder restAdapterBuilder = getDefaultRestAdapterBuilder();
-        this.service = restAdapterBuilder.build().create(FoursquareApiService.class);
+        RestAdapter.Builder restAdapterBuilder=getDefaultRestAdapterBuilder();
+        this.service = restAdapter.create(FoursquareApiService.class);
     }
 ``` 
 
