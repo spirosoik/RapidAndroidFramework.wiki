@@ -4,7 +4,36 @@ First of you must know how to use [Retrofit 1.7.0](http://square.github.io/retro
 
 Let's assume that you want to fetch data from Foursquare API. You must do the followings:
 
-* Create a new class ```FoursquareApiManager``` which extends ```AbstractApiManager<T>``` where ```T``` is the interface with the services you want to implement by Foursquare like ```/explore``` , ```/search```.
+* Create a new class ```FoursquareApiManager``` which extends ```AbstractApiManager<T>``` where ```T``` is the interface with the services you want to implement by Foursquare like ```/explore``` , ```/search```. eg.
+
+```java
+public interface FoursquareApiService {
+
+    @GET("/venues/explore")
+    Explore explore( //
+                     @Query("ll") String ll, //
+                     @Query("client_id") String clientId, //
+                     @Query("client_secret") String clientSecret, //
+                     @Query("limit") Integer limit, //
+                     @Query("sortByDistance") Integer sortByDistance, //
+                     @Query("v") String date //
+    );
+
+    @GET("/venues/search")
+    SearchResult search( //
+                         @Query("intent") String intent, //
+                         @Query("radius") Integer radius, //
+                         @Query("ll") String ll, //
+                         @Query("client_id") String clientId, //
+                         @Query("client_secret") String clientSecret, //
+                         @Query("query") String query, //
+                         @Query("limit") Integer limit, //
+                         @Query("sortByDistance") Integer sortByDistance, //
+                         @Query("v") String date//
+    );
+}
+```
+
 * Then implement the necessary method getApiUrl eg.
 
 ```java
