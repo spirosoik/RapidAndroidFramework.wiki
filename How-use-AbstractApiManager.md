@@ -10,26 +10,26 @@ Let's assume that you want to fetch data from Foursquare API. You must do the fo
 public interface FoursquareApiService {
 
     @GET("/venues/explore")
-    Explore explore( //
-                     @Query("ll") String ll, //
-                     @Query("client_id") String clientId, //
-                     @Query("client_secret") String clientSecret, //
-                     @Query("limit") Integer limit, //
-                     @Query("sortByDistance") Integer sortByDistance, //
-                     @Query("v") String date //
+    Explore explore(
+                     @Query("ll") String ll,
+                     @Query("client_id") String clientId,
+                     @Query("client_secret") String clientSecret,
+                     @Query("limit") Integer limit,
+                     @Query("sortByDistance") Integer sortByDistance,
+                     @Query("v") String date
     );
 
     @GET("/venues/search")
-    SearchResult search( //
-                         @Query("intent") String intent, //
-                         @Query("radius") Integer radius, //
-                         @Query("ll") String ll, //
-                         @Query("client_id") String clientId, //
-                         @Query("client_secret") String clientSecret, //
-                         @Query("query") String query, //
-                         @Query("limit") Integer limit, //
-                         @Query("sortByDistance") Integer sortByDistance, //
-                         @Query("v") String date//
+    SearchResult search(
+                         @Query("intent") String intent,
+                         @Query("radius") Integer radius,
+                         @Query("ll") String ll,
+                         @Query("client_id") String clientId,
+                         @Query("client_secret") String clientSecret,
+                         @Query("query") String query,
+                         @Query("limit") Integer limit,
+                         @Query("sortByDistance") Integer sortByDistance,
+                         @Query("v") String date
     );
 }
 ```
