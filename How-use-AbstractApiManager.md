@@ -14,7 +14,7 @@ Let's assume that you want to fetch data from Foursquare API. You must do the fo
     }
 ```
 
-* Create a constructor and  initialise the service (interface) for the this Manager eg.
+* Create a constructor and  initialise the service (interface) for this ΑPI Manager eg.
 
 ```java
     public FoursquareApiManager()
