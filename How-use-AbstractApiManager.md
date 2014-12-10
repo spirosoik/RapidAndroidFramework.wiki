@@ -59,11 +59,14 @@ public interface FoursquareApiService {
     /**
      * Get places from Foursquare
      */
+    /**
+     * Get places from Foursquare
+     */
     public void explore(String ll, String clientId, String clientSecret,
                         int limit, int sortByDistance, String v)
     {
-        ApiRequestAttrs attrs = new ApiRequestAttrs(this, FoursquareResources.EXPLORE, ll, clientId,
-                clientSecret, limit, sortByDistance, v);
+        ApiRequestAttrs attrs = new ApiRequestAttrs(this, FoursquareResources.EXPLORE, 
+            ll, clientId, clientSecret, limit, sortByDistance, v);
         super.execute(attrs);
     }
 ``` 
