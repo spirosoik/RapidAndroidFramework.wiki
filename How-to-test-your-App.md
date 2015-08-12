@@ -10,4 +10,4 @@ There is a folder which is called scripts. You can use these shell scripts to ru
 
 If you run the ```run-tests-fast.sh``` the reports will be generated into project folder under the directory ```build``` as a local webpage ```index.html``` (there is a message with the full path when the running process of the script stops). 
 
-If you want You can define the destination folder [here](https://github.com/GR8-LLC/android/blob/master/build.gradle#L51) 
+If you want, you can define the destination folder [here](https://github.com/GR8-LLC/android/blob/master/build.gradle#L51) 
